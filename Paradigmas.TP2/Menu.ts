@@ -22,7 +22,7 @@ const base: [string, string, number][] = [
   ["Comprar", "Ir al super a comprar frutas", 3]
 ];
 
-// Cargar tareas iniciales
+
 function cargarIniciales(): void {
   for (const t of base) {
     tareas.push({
@@ -167,3 +167,4 @@ function main(): void {
 }
 
 main();
+
